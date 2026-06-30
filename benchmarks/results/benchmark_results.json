@@ -1,0 +1,29 @@
+{
+  "matching": {
+    "n_orders": 200000,
+    "n_trades": 172521,
+    "elapsed_s": 2.2922,
+    "throughput_ops_sec": 87252.2,
+    "latency_min_us": 2.26,
+    "latency_p50_us": 6.87,
+    "latency_p90_us": 23.85,
+    "latency_p99_us": 48.29,
+    "latency_p999_us": 80.79,
+    "latency_max_us": 42476.72,
+    "book_live_orders": 32051,
+    "book_bid_levels": 136,
+    "book_ask_levels": 115
+  },
+  "cancellation": {
+    "attempted": 50000,
+    "cancelled": 17183,
+    "elapsed_s": 0.064602,
+    "throughput_ops_sec": 773974.3
+  },
+  "fenwick": {
+    "queries": 500000,
+    "elapsed_s": 0.663009,
+    "throughput_ops_sec": 754137.6,
+    "avg_latency_us": 1.326
+  }
+}

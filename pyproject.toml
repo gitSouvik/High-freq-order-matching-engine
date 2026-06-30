@@ -1,0 +1,46 @@
+[project]
+name = "hft-matching-engine"
+version = "1.0.0"
+description = "A high-frequency in-memory order matching engine with O(1) cancellation, O(log N) matching, and a real-time WebSocket gateway."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Souvik" }]
+keywords = ["orderbook", "matching-engine", "trading", "websocket", "asyncio", "fenwick-tree", "hft"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Financial and Insurance Industry",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Office/Business :: Financial :: Investment",
+]
+
+dependencies = [
+    "websockets>=13.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0", "pytest-cov>=5.0.0"]
+ui = ["rich>=13.0.0"]
+
+[project.urls]
+Homepage = "https://github.com/<your-username>/hft-matching-engine"
+Documentation = "https://github.com/<your-username>/hft-matching-engine/blob/main/docs/ARCHITECTURE.md"
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["engine*", "network*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v"
+
+[tool.coverage.run]
+source = ["engine", "network"]
